@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="900" viewBox="0 0 1200 900" role="img" aria-label="Tokachi placeholder image">
+  <defs>
+    <linearGradient id="sky" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0" stop-color="#7cc8f5"/>
+      <stop offset="0.48" stop-color="#f7f3dc"/>
+      <stop offset="1" stop-color="#2f6f5e"/>
+    </linearGradient>
+    <linearGradient id="field" x1="0" x2="1" y1="0" y2="0">
+      <stop offset="0" stop-color="#c8b06a"/>
+      <stop offset="0.38" stop-color="#5c9f62"/>
+      <stop offset="0.72" stop-color="#d8df91"/>
+      <stop offset="1" stop-color="#23745f"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="900" fill="url(#sky)"/>
+  <path d="M0 420 C180 350 330 390 500 340 C710 280 850 350 1200 285 L1200 900 L0 900 Z" fill="#355f73" opacity="0.38"/>
+  <path d="M0 560 C190 505 390 540 590 485 C840 415 1040 470 1200 430 L1200 900 L0 900 Z" fill="url(#field)"/>
+  <path d="M0 690 C260 610 520 735 760 645 C920 585 1040 600 1200 560 L1200 900 L0 900 Z" fill="#f1efe4" opacity="0.34"/>
+  <g opacity="0.72">
+    <rect x="118" y="305" width="12" height="240" rx="6" fill="#f8fafc"/>
+    <rect x="150" y="285" width="10" height="260" rx="5" fill="#f8fafc"/>
+    <rect x="181" y="322" width="11" height="230" rx="5" fill="#f8fafc"/>
+    <circle cx="124" cy="260" r="62" fill="#5aa174"/>
+    <circle cx="155" cy="245" r="72" fill="#4c966a"/>
+    <circle cx="190" cy="275" r="55" fill="#6cab78"/>
+  </g>
+  <text x="64" y="806" fill="#ffffff" font-family="Arial, sans-serif" font-size="42" font-weight="700">OBIHIRO TOKACHI</text>
+  <text x="66" y="850" fill="#ffffff" font-family="Arial, sans-serif" font-size="24" opacity="0.82">Replace this local placeholder with your photography</text>
+</svg>
